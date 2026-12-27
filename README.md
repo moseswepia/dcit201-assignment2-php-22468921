@@ -106,8 +106,8 @@ Markdown report:
 | Esi Boateng | 91 | 69 |
 
 Records: 3 | Generated on 2026-12-26
-Saved CSV: [repository path]/q4-abstraction/output/lab-scores.csv
-Saved Markdown: [repository path]/q4-abstraction/output/lab-scores.md
+Saved CSV: output/lab-scores.csv
+Saved Markdown: output/lab-scores.md
 Abstract class instantiation: rejected (Cannot instantiate abstract class ReportExporter)
 ```
 
