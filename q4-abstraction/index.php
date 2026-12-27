@@ -53,7 +53,7 @@ function saveReport(Exportable $e, array $rows, string $basename): string
     $safeBasename = basename($basename);
     $path = $directory . '/' . $safeBasename . '.' . $e->getFileExtension();
     if (file_put_contents($path, $e->export($rows)) === false) throw new RuntimeException('Could not save report.');
-    return $path;
+    return 'output/' . $safeBasename . '.' . $e->getFileExtension();
 }
 
 $rows = [
